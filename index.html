@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khaddar Karigar — Kamalia Khaddar, Woven for the Future</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- animated grid backdrop -->
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="scan-line" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">KHADDAR<span class="dot">.</span>KARIGAR</a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#collection">Collection</a>
+      <a href="#kamalia">Kamalia Fabrics</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" id="cartBtn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 4h2l2.4 12.4a2 2 0 0 0 2 1.6h7.2a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="9.5" cy="20.5" r="1.2"/><circle cx="17" cy="20.5" r="1.2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow reveal">// HANDLOOM &nbsp;×&nbsp; NEXT-GEN TEXTILE LAB</p>
+    <h1 class="hero-title reveal">
+      Kamalia Khaddar,<br>
+      <span class="accent">re-engineered for tomorrow.</span>
+    </h1>
+    <p class="hero-sub reveal">Century-old handloom craft from Kamalia, Punjab — scanned, graded, and delivered through a modern digital atelier. Same fibre. Same artisans. A completely new experience.</p>
+    <div class="hero-cta reveal">
+      <a href="#collection" class="btn btn-primary">Enter the Collection</a>
+      <a href="#kamalia" class="btn btn-ghost">View Kamalia Fabrics</a>
+    </div>
+    <div class="hero-stats reveal">
+      <div><strong>40+</strong><span>Artisan Families</span></div>
+      <div><strong>100%</strong><span>Pure Desi Cotton</span></div>
+      <div><strong>06</strong><span>Signature Weaves</span></div>
+    </div>
+  </div>
+  <div class="hero-loom" aria-hidden="true">
+    <canvas id="threadCanvas"></canvas>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>KAMALIA · PUNJAB</span><span>◆</span><span>HAND-SPUN COTTON</span><span>◆</span><span>ZERO MACHINE SHORTCUTS</span><span>◆</span><span>EST. TRADITION</span><span>◆</span>
+    <span>KAMALIA · PUNJAB</span><span>◆</span><span>HAND-SPUN COTTON</span><span>◆</span><span>ZERO MACHINE SHORTCUTS</span><span>◆</span><span>EST. TRADITION</span><span>◆</span>
+  </div>
+</div>
+
+<!-- KAMALIA FABRIC SAMPLES -->
+<section class="kamalia" id="kamalia">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">FABRIC ARCHIVE</p>
+      <h2>Kamalia's Most Famous Khaddar</h2>
+      <p class="section-sub">Six signature weaves that made Kamalia, Punjab the handloom capital of Pakistan — each sample scanned from real loom output.</p>
+    </div>
+
+    <div class="fabric-grid">
+
+      <article class="fabric-card reveal" data-fabric="karandi">
+        <div class="fabric-swatch"><span class="scan-tag">SAMPLE 01</span></div>
+        <div class="fabric-info">
+          <h3>Karandi Khaddar</h3>
+          <p>Soft, tightly-spun weave — the most sought-after Kamalia khaddar for winter suits, prized for its smooth hand-feel.</p>
+        </div>
+      </article>
+
+      <article class="fabric-card reveal" data-fabric="latha">
+        <div class="fabric-swatch"><span class="scan-tag">SAMPLE 02</span></div>
+        <div class="fabric-info">
+          <h3>Latha Khaddar</h3>
+          <p>The classic plain-weave khaddar — coarse, breathable, and the base cloth Kamalia built its name on.</p>
+        </div>
+      </article>
+
+      <article class="fabric-card reveal" data-fabric="dorukha">
+        <div class="fabric-swatch"><span class="scan-tag">SAMPLE 03</span></div>
+        <div class="fabric-info">
+          <h3>Do-Rukha Khaddar</h3>
+          <p>"Two-toned" reversible khaddar, dyed differently on each face — a Kamalia specialty for formal winter wear.</p>
+        </div>
+      </article>
+
+      <article class="fabric-card reveal" data-fabric="chevron">
+        <div class="fabric-swatch"><span class="scan-tag">SAMPLE 04</span></div>
+        <div class="fabric-info">
+          <h3>Cheveron Khaddar</h3>
+          <p>Herringbone-patterned handloom weave, woven on a modified loom setting for a raised zig-zag texture.</p>
+        </div>
+      </article>
+
+      <article class="fabric-card reveal" data-fabric="summer">
+        <div class="fabric-swatch"><span class="scan-tag">SAMPLE 05</span></div>
+        <div class="fabric-info">
+          <h3>Summer Designer Khaddar</h3>
+          <p>A lighter-gauge khaddar, loosened weave for warm weather, often finished with block-print motifs.</p>
+        </div>
+      </article>
+
+      <article class="fabric-card reveal" data-fabric="winter">
+        <div class="fabric-swatch"><span class="scan-tag">SAMPLE 06</span></div>
+        <div class="fabric-info">
+          <h3>Winter Heavy Khaddar</h3>
+          <p>Dense, high-GSM khaddar spun thick for peak winter — the warmest cloth to come off a Kamalia loom.</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTION -->
+<section class="collection" id="collection">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">COLLECTION</p>
+      <h2>The Winter Khaddar Edit</h2>
+      <p class="section-sub">Garments cut from the fabric samples above — handwoven and finished the traditional way.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card reveal" data-swatch="charcoal">
+        <div class="product-visual"><span class="tag">New</span></div>
+        <div class="product-info">
+          <h3>Charcoal Waistcoat</h3>
+          <p class="product-meta">Karandi khaddar &bull; Hand-stitched</p>
+          <div class="product-row">
+            <span class="price">Rs 4,850</span>
+            <button class="add-btn" data-name="Charcoal Waistcoat">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-swatch="rust">
+        <div class="product-visual"><span class="tag">Best Seller</span></div>
+        <div class="product-info">
+          <h3>Rust Angarkha Kurta</h3>
+          <p class="product-meta">Do-rukha khaddar &bull; Heavy weave</p>
+          <div class="product-row">
+            <span class="price">Rs 5,200</span>
+            <button class="add-btn" data-name="Rust Angarkha Kurta">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-swatch="indigo">
+        <div class="product-visual"></div>
+        <div class="product-info">
+          <h3>Indigo Shalwar Set</h3>
+          <p class="product-meta">Latha khaddar &bull; Two-piece</p>
+          <div class="product-row">
+            <span class="price">Rs 6,400</span>
+            <button class="add-btn" data-name="Indigo Shalwar Set">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-swatch="cream">
+        <div class="product-visual"></div>
+        <div class="product-info">
+          <h3>Cream Karandi Shawl</h3>
+          <p class="product-meta">Karandi khaddar &bull; Lightweight</p>
+          <div class="product-row">
+            <span class="price">Rs 3,100</span>
+            <button class="add-btn" data-name="Cream Karandi Shawl">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-swatch="onyx">
+        <div class="product-visual"><span class="tag">Limited</span></div>
+        <div class="product-info">
+          <h3>Onyx Khaddar Coat</h3>
+          <p class="product-meta">Winter heavy khaddar &bull; Fully lined</p>
+          <div class="product-row">
+            <span class="price">Rs 8,900</span>
+            <button class="add-btn" data-name="Onyx Khaddar Coat">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card reveal" data-swatch="mustard">
+        <div class="product-visual"></div>
+        <div class="product-info">
+          <h3>Mustard Kurta</h3>
+          <p class="product-meta">Summer designer khaddar &bull; Everyday</p>
+          <div class="product-row">
+            <span class="price">Rs 3,650</span>
+            <button class="add-btn" data-name="Mustard Kurta">Add to Cart</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="wrap story-inner">
+    <div class="story-text reveal">
+      <p class="eyebrow">OUR STORY</p>
+      <h2>An old loom, a new interface</h2>
+      <p>Khaddar isn't just another fabric — it's a centuries-old tradition still hand-spun and woven on wooden looms in Kamalia today. We work directly with artisan families, digitising their catalogue without changing a single thread of the process.</p>
+      <p>Every bolt still takes roughly three days — spinning, dyeing, weaving, all by hand. We just built the front-end.</p>
+      <div class="story-stats">
+        <div><strong>3</strong><span>Days per bolt</span></div>
+        <div><strong>0</strong><span>Machine shortcuts</span></div>
+        <div><strong>1</strong><span>Family, one loom</span></div>
+      </div>
+    </div>
+    <div class="story-visual reveal" aria-hidden="true">
+      <div class="loom-frame">
+        <div class="loom-vlines"></div>
+        <div class="shuttle"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">REVIEWS</p>
+      <h2>What Our Customers Say</h2>
+    </div>
+    <div class="review-grid">
+      <blockquote class="review-card reveal">
+        <p>"The fabric is genuinely pure — the warmth you get from real Kamalia khaddar just isn't found anywhere else."</p>
+        <cite>— Humaira Aslam, Lahore</cite>
+      </blockquote>
+      <blockquote class="review-card reveal">
+        <p>"I've had my Karandi waistcoat for three years now, and the colour and texture are still holding up."</p>
+        <cite>— Usman Malik, Multan</cite>
+      </blockquote>
+      <blockquote class="review-card reveal">
+        <p>"Delivery was on time, packaging was great, and the fabric quality was even better than the photos."</p>
+        <cite>— Saima Khan, Islamabad</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="wrap newsletter-inner reveal">
+    <div>
+      <h2>Join the Khaddar Karigar Circle</h2>
+      <p>Be the first to hear about new fabric drops and special offers.</p>
+    </div>
+    <form id="newsletterForm" class="newsletter-form">
+      <input type="email" placeholder="Your email address" required>
+      <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer" id="contact">
+  <div class="wrap footer-inner">
+    <div class="footer-col">
+      <a href="#top" class="logo">KHADDAR<span class="dot">.</span>KARIGAR</a>
+      <p>Handwoven Kamalia khaddar, delivered to your door.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Links</h4>
+      <a href="#kamalia">Kamalia Fabrics</a>
+      <a href="#collection">Collection</a>
+      <a href="#story">Our Story</a>
+      <a href="#reviews">Reviews</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+923000000000">+92 300 0000000</a>
+      <a href="mailto:hello@khaddarkarigar.pk">hello@khaddarkarigar.pk</a>
+      <p>Kamalia, Punjab, Pakistan</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>&copy; 2026 Khaddar Karigar — All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
